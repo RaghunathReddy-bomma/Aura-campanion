@@ -1,0 +1,6 @@
+{
+  "name": "AI Productivity Companion",
+  "description": "An AI-powered productivity companion that pro-actively helps users plan, prioritize, and complete tasks with voice support, automatic planning, habit tracking, and context-aware reminders.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
